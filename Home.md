@@ -12,6 +12,26 @@ _(work in progress)_
 
 ### GNU Radio Profiling
 
+One alternative to profile GNU Radio flowgraphs is through its built-in [performance counters](https://wiki.gnuradio.org/index.php/PerformanceCounters). To enable them, GNU Radio has to be built from sources (including some additional dependencies) as explained below. These instruction build and install GNURadio 3.7.9.3, which looks like a stable "pre-3.8" version. We initially tried GNURadio 3.8, but there are some major changes between 3.7 and 3.8 (for example, the use of YAML instead of XML) that complicate the installation of other GNURadio projects.
+
+1. Install UHD (to be able to use USRP devices):
+
+   ``sudo apt-get install libuhd-dev libuhd003 uhd-host``
+
+2. Install Boost 1.57 from sources:
+   ``
+   cd ~/gnuradio/
+   wget http://sourceforge.net/projects/boost/files/boost/1.57.0/boost_1_57_0.tar.bz2 
+   tar xjvf boost_1_57_0.tar.bz2
+   cd boost_1_57_0/
+   sudo apt-get update
+   sudo apt-get install build-essential g++ python-dev autotools-dev libicu-dev build-essential libbz2-dev libboost-all-dev
+   ./bootstrap.sh --prefix=/usr/
+   ./b2
+   sudo ./b2 install
+   ``
+
+
 ### ROS Profiling
 
 ## Lessons Learned
