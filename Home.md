@@ -15,8 +15,9 @@ _(work in progress)_
 One alternative to profile GNU Radio flowgraphs is through its built-in [performance counters](https://wiki.gnuradio.org/index.php/PerformanceCounters). To enable them, GNU Radio has to be built from sources (including some additional dependencies) as explained below. These instruction build and install GNURadio 3.7.9.3, which looks like a stable "pre-3.8" version. We initially tried GNURadio 3.8, but there are some major changes between 3.7 and 3.8 (for example, the use of YAML instead of XML) that complicate the installation of other GNURadio projects.
 
 1. Install UHD (to be able to use USRP devices):
-
-   ``sudo apt-get install libuhd-dev libuhd003 uhd-host``
+   ```
+   sudo apt-get install libuhd-dev libuhd003 uhd-host
+   ```
 
 2. Install Boost 1.57 from sources:
    ```
@@ -30,6 +31,38 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    ./b2
    sudo ./b2 install
    ```
+
+3. Install GMP (GNU Multiple Precision Arithmetic Library):
+   ```
+   sudo apt-get install libgmp3-dev
+   ```
+
+4. Install Apache Thrift 0.9.2 _(the exact version 0.9.2 is required)_:
+   ```
+   cd ~/gnuradio/
+   git clone https://github.com/apache/thrift.git thrift
+   cd thrift
+   git checkout 0.9.2
+   ./bootstrap
+   ./configure --prefix=/usr --with-cpp --with-python
+   make
+   sudo make install
+   thrift --version
+   ```
+
+5. Install GNU Radio:
+   ```
+   cd ~/gnuradio/
+   wget https://www.gnuradio.org/releases/gnuradio/gnuradio-3.7.9.3.tar.gz 
+   tar xzvf gnuradio-3.7.9.3.tar.gz
+   cd gnuradio-3.7.9.3/
+   mkdir build
+   cd build/
+   cmake -DENABLE_PERFORMANCE_COUNTERS=True -DCMAKE_BUILD_TYPE=Debug -DPYTHON_EXECUTABLE=/usr/bin/python ../
+   make && make test
+   sudo make install
+   ```
+
 
 
 ### ROS Profiling
