@@ -19,7 +19,7 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    ``sudo apt-get install libuhd-dev libuhd003 uhd-host``
 
 2. Install Boost 1.57 from sources:
-   ``
+   ```
    cd ~/gnuradio/
    wget http://sourceforge.net/projects/boost/files/boost/1.57.0/boost_1_57_0.tar.bz2 
    tar xjvf boost_1_57_0.tar.bz2
@@ -29,7 +29,7 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    ./bootstrap.sh --prefix=/usr/
    ./b2
    sudo ./b2 install
-   ``
+   ```
 
 
 ### ROS Profiling
