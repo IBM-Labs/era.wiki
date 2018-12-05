@@ -8,9 +8,7 @@ This wiki captures some additional ERA development efforts that we consider wort
 
 _(work in progress)_
 
-## ERA Profiling
-
-### GNU Radio Profiling
+## Enabling GNU Radio's Performance Counters
 
 One alternative to profile GNU Radio flowgraphs is through its built-in [performance counters](https://wiki.gnuradio.org/index.php/PerformanceCounters). To enable them, GNU Radio has to be built from sources (including some additional dependencies) as explained below. These instruction build and install GNU Radio 3.7.9.3, which looks like a stable "pre-3.8" version. We initially tried GNU Radio 3.8, but there are some major changes between 3.7 and 3.8 (for example, the use of YAML instead of XML) that complicate the installation of other GNU Radio projects.
 
@@ -99,8 +97,6 @@ then try to first remove the following folders (which are likely locked by root)
    ~/.cache/dconf
    ~/.dbus
    ```
-
-### ROS Profiling
 
 ## Lessons Learned
 
