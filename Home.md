@@ -8,8 +8,11 @@ This wiki captures some additional ERA development efforts that we consider wort
 
 _(work in progress)_
 
-## Enabling GNU Radio's Performance Counters
+## ERA Profiling
 
+### GNU Radio Profiling
+
+### ROS Profiling
 
 ## Lessons Learned
 
