@@ -63,7 +63,42 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    sudo make install
    ```
 
+**Note 1:** Ensure that `gnuradio-companion` (GRC) is among the _Gnuradio enabled components_ at the end of the `cmake` output. GRC will not be installed if any of the required components are missing!
 
+**Note 2:** Ensure that `thrift` is among the _Gnuradio enabled components_ at the end of the `cmake` output. This is required to access GNURadio's performance counters using [ControlPort](https://wiki.gnuradio.org/index.php/ControlPort). In case of any problems, verify that `gr-ctrlport` is properly configured during the execution of `cmake`:
+   ```
+   -- Configuring gr-ctrlport support...
+   --   Dependency Boost_FOUND = 1
+   --   Dependency SWIG_FOUND = TRUE
+   --   Dependency SWIG_VERSION_CHECK = TRUE
+   --   Dependency ENABLE_GNURADIO_RUNTIME = ON
+   --   Enabling gr-ctrlport support.
+   --   Override with -DENABLE_GR_CTRLPORT=ON/OFF
+   -- Loading build date Fri, 30 Nov 2018 15:36:58 into constants...
+   -- Loading version 3.7.9.3 into constants...
+   --
+   -- Python checking for Thrift
+   -- Python checking for Thrift - found
+   -- Found THRIFT: /usr/lib/libthrift.so
+   -- Found and enabling Thrift backend to ControlPort
+   -- Running thrift to build C++ bindings
+   -- TRY_SHM_VMCIRCBUF set to ON.
+   ```
+
+If Python cannot find `thrift`, check the `PYTHONPATH` environment variable – it should look like this:
+   ```
+   PYTHONPATH=/usr/local/lib/python2.7/dist-packages:/usr/lib/python2.7/site-packages
+   ```
+
+**Note 3:** If the following error appears when the GNU Radio Companion (GRC) is launched:
+   ```
+   dconf-WARNING **: failed to commit changes to dconf: Could not connect: Connection refused
+   ```
+then try to first remove the following folders (which are likely locked by root):
+   ```
+   ~/.cache/dconf
+   ~/.dbus
+   ```
 
 ### ROS Profiling
 
