@@ -12,7 +12,7 @@ _(work in progress)_
 
 ### GNU Radio Profiling
 
-One alternative to profile GNU Radio flowgraphs is through its built-in [performance counters](https://wiki.gnuradio.org/index.php/PerformanceCounters). To enable them, GNU Radio has to be built from sources (including some additional dependencies) as explained below. These instruction build and install GNURadio 3.7.9.3, which looks like a stable "pre-3.8" version. We initially tried GNURadio 3.8, but there are some major changes between 3.7 and 3.8 (for example, the use of YAML instead of XML) that complicate the installation of other GNURadio projects.
+One alternative to profile GNU Radio flowgraphs is through its built-in [performance counters](https://wiki.gnuradio.org/index.php/PerformanceCounters). To enable them, GNU Radio has to be built from sources (including some additional dependencies) as explained below. These instruction build and install GNU Radio 3.7.9.3, which looks like a stable "pre-3.8" version. We initially tried GNU Radio 3.8, but there are some major changes between 3.7 and 3.8 (for example, the use of YAML instead of XML) that complicate the installation of other GNU Radio projects.
 
 1. Install UHD (to be able to use USRP devices):
    ```
@@ -65,7 +65,7 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
 
 **Note 1:** Ensure that `gnuradio-companion` (GRC) is among the _Gnuradio enabled components_ at the end of the `cmake` output. GRC will not be installed if any of the required components are missing!
 
-**Note 2:** Ensure that `thrift` is among the _Gnuradio enabled components_ at the end of the `cmake` output. This is required to access GNURadio's performance counters using [ControlPort](https://wiki.gnuradio.org/index.php/ControlPort). In case of any problems, verify that `gr-ctrlport` is properly configured during the execution of `cmake`:
+**Note 2:** Ensure that `thrift` is among the _Gnuradio enabled components_ at the end of the `cmake` output. This is required to access GNU Radio's performance counters using [ControlPort](https://wiki.gnuradio.org/index.php/ControlPort). In case of any problems, verify that `gr-ctrlport` is properly configured during the execution of `cmake`:
    ```
    -- Configuring gr-ctrlport support...
    --   Dependency Boost_FOUND = 1
