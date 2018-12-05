@@ -2,7 +2,14 @@
 
 ## Introduction
 
+This wiki captures some additional ERA development efforts that we consider worth being documented. This is "live" text that will keep evolving with new contributions.
+
 ## Known Issues and Limitations
+
+_(work in progress)_
+
+## Enabling GNU Radio's Performance Counters
+
 
 ## Lessons Learned
 
