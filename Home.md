@@ -43,7 +43,7 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    git checkout 0.9.2
    ./bootstrap
    ./configure --prefix=/usr --with-cpp --with-python
-   make
+   make -j8
    sudo make install
    thrift --version
    ```
@@ -57,7 +57,7 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    mkdir build
    cd build/
    cmake -DENABLE_PERFORMANCE_COUNTERS=True -DCMAKE_BUILD_TYPE=Debug -DPYTHON_EXECUTABLE=/usr/bin/python ../
-   make && make test
+   make -j8 && make test
    sudo make install
    ```
 
