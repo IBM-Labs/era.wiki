@@ -61,9 +61,11 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    sudo make install
    ```
 
-**Note 1:** Ensure that `gnuradio-companion` (GRC) is among the _Gnuradio enabled components_ at the end of the `cmake` output. GRC will not be installed if any of the required components are missing!
+**Note 1:** At present, we have not managed to enable [Volk](https://wiki.gnuradio.org/index.php/Volk) when GNU Radio is built from sources. In other words, Volk is only enabled when GNU Radio is compiled with `apt`.
 
-**Note 2:** Ensure that `thrift` is among the _Gnuradio enabled components_ at the end of the `cmake` output. This is required to access GNU Radio's performance counters using [ControlPort](https://wiki.gnuradio.org/index.php/ControlPort). In case of any problems, verify that `gr-ctrlport` is properly configured during the execution of `cmake`:
+**Note 2:** Ensure that `gnuradio-companion` (GRC) is among the _Gnuradio enabled components_ at the end of the `cmake` output. GRC will not be installed if any of the required components are missing!
+
+**Note 3:** Ensure that `thrift` is among the _Gnuradio enabled components_ at the end of the `cmake` output. This is required to access GNU Radio's performance counters using [ControlPort](https://wiki.gnuradio.org/index.php/ControlPort). In case of any problems, verify that `gr-ctrlport` is properly configured during the execution of `cmake`:
    ```
    -- Configuring gr-ctrlport support...
    --   Dependency Boost_FOUND = 1
@@ -88,7 +90,7 @@ If Python cannot find `thrift`, check the `PYTHONPATH` environment variable – 
    PYTHONPATH=/usr/local/lib/python2.7/dist-packages:/usr/lib/python2.7/site-packages
    ```
 
-**Note 3:** If the following error appears when the GNU Radio Companion (GRC) is launched:
+**Note 4:** If the following error appears when the GNU Radio Companion (GRC) is launched:
    ```
    dconf-WARNING **: failed to commit changes to dconf: Could not connect: Connection refused
    ```
