@@ -69,7 +69,14 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    export PYTHONPATH=/opt/gnuradio/lib/python2.7/dist-packages:$PYTHONPATH
    ```
 
-**Note 1:** At present, we have not managed to enable [Volk](https://wiki.gnuradio.org/index.php/Volk) when GNU Radio is built from sources. In other words, Volk is only enabled when GNU Radio is compiled with `apt`.
+7. Adjust GNU Radio Companion's configuration file (`~/.gnuradio/config.conf`) to allow it to find our out-of-tree modules (usually, this step is only needed when GNU Radio is installed in a user-defined location with the `CMAKE_INSTALL_PREFIX` switch):
+   ```
+   [grc]
+   global_blocks_path = /opt/gnuradio/share/gnuradio/grc/blocks
+   local_blocks_path = /usr/local/share/gnuradio/grc/blocks
+   ```
+
+**Note 1:** ~~At present, we have not managed to enable [Volk](https://wiki.gnuradio.org/index.php/Volk) when GNU Radio is built from sources. In other words, Volk is only enabled when GNU Radio is compiled with `apt`.~~
 
 **Note 2:** Ensure that `gnuradio-companion` (GRC) is among the _Gnuradio enabled components_ at the end of the `cmake` output. GRC will not be installed if any of the required components are missing!
 
