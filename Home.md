@@ -61,13 +61,13 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    sudo make install
    ```
 
-Add the custom installation directories to the environment settings:
-```
-export PATH=/opt/gnuradio/bin:$PATH
-export LD_LIBRARY_PATH=/opt/gnuradio/lib:$LD_LIBRARY_PATH
-export PKG_CONFIG_PATH=/opt/gnuradio/lib/pkgconfig:$PKG_CONFIG_PATH
-export PYTHONPATH=/opt/gnuradio/lib/python2.7/dist-packages:$PYTHONPATH
-```
+6. Add the custom installation directories to the environment settings:
+   ```
+   export PATH=/opt/gnuradio/bin:$PATH
+   export LD_LIBRARY_PATH=/opt/gnuradio/lib:$LD_LIBRARY_PATH
+   export PKG_CONFIG_PATH=/opt/gnuradio/lib/pkgconfig:$PKG_CONFIG_PATH
+   export PYTHONPATH=/opt/gnuradio/lib/python2.7/dist-packages:$PYTHONPATH
+   ```
 
 **Note 1:** At present, we have not managed to enable [Volk](https://wiki.gnuradio.org/index.php/Volk) when GNU Radio is built from sources. In other words, Volk is only enabled when GNU Radio is compiled with `apt`.
 
