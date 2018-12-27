@@ -76,7 +76,7 @@ One alternative to profile GNU Radio flowgraphs is through its built-in [perform
    local_blocks_path = /usr/local/share/gnuradio/grc/blocks
    ```
 
-**Note 1:** ~~At present, we have not managed to enable [Volk](https://wiki.gnuradio.org/index.php/Volk) when GNU Radio is built from sources. In other words, Volk is only enabled when GNU Radio is compiled with `apt`.~~
+**Note 1:** ~~At present, we have not managed to enable [Volk](https://wiki.gnuradio.org/index.php/Volk) when GNU Radio is built from sources. In other words, Volk is only enabled when GNU Radio is compiled with `apt`.~~ _(fixed)_
 
 **Note 2:** Ensure that `gnuradio-companion` (GRC) is among the _Gnuradio enabled components_ at the end of the `cmake` output. GRC will not be installed if any of the required components are missing!
 
