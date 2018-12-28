@@ -7,6 +7,9 @@ In this page you will find how-to run ERA on platforms other than x86 as well as
 Follow the instructions on the next link:
 
 https://medium.com/developments-and-implementations-on-zynq-7000-ap/install-ubuntu-16-04-lts-on-zynq-zc702-using-petalinux-2016-4-e1da902eaff7
+
+To use full capabilities of the platform, use a rootfs for arm64. The one provided in the previous link is armhf (arm32).
+
 TODO: Dump/summarize the steps contents in this wiki
 
 With this you will be able to boot Ubuntu 16.04, without GUI support.
