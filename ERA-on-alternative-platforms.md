@@ -13,14 +13,15 @@ With this you will be able to boot Ubuntu 16.04, without GUI support.
 
 Follow the indications for installing ERA as normal.
 
-### Instaling gnuradio
+### Instaling GNUradio
+
 Currently installing gnuradio from ubuntu:arm64 repositories will provide a volk version that does not support neon extensions.
 
 To make use of volk kernels, volk must be compiled from sources, and change the /lib/libvolk.so to point to the new compiled library
 
 Check PYTHONPATH
 
-##Booting 
+## Booting 
 Set Switch SW6 to (1:on,2:off,3:off,4:off) for booting from SD Card.
 
 ### Comunication with the Board
