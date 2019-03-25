@@ -1,7 +1,9 @@
-*********WIP***********
 # Introduction
 
 In this page you will find how-to run ERA on platforms other than x86 as well as findings and discoveries of such process.
+
+## Limitations
+ZCU102 is not OpenCL capable. Therefore OpenCL cannot be used to perform computation in the Mali GPU. [1]
 
 ## ERA on ARM (Xilinx ZYNQ UltraSCALE [ARM+Mali+FPGA])
 Follow the instructions on the next link:
@@ -31,3 +33,7 @@ Set Switch SW6 to (1:on,2:off,3:off,4:off) for booting from SD Card.
   UART through usb (115200 8N1 ttyUSB0)
 
 ## ERA on POWER
+
+### Refs
+
+[1] https://forums.xilinx.com/t5/Embedded-Linux/opencl-mali-gpu-Petalinux-zcu102/td-p/812797
