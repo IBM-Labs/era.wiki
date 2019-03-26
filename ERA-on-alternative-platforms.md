@@ -34,6 +34,7 @@ delete_head_blocking used instead
 Adjusted memset size
 #### cexpf
 FPGA
+
 NEON vectorized
 #### viterbi_decoder
 NEON vectorized
