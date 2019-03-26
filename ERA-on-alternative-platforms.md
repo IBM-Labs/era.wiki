@@ -6,17 +6,11 @@ In this page you will find how-to run ERA on platforms other than x86 as well as
 ZCU102 is not OpenCL capable. Therefore OpenCL cannot be used to perform computation in the Mali GPU. [1]
 
 ## ERA on ARM (Xilinx ZYNQ UltraSCALE [ARM+Mali+FPGA])
-Follow the instructions on the next link:
-
-https://medium.com/developments-and-implementations-on-zynq-7000-ap/install-ubuntu-16-04-lts-on-zynq-zc702-using-petalinux-2016-4-e1da902eaff7
-
-To use full capabilities of the platform, use a rootfs for arm64. The one provided in the previous link is armhf (arm32).
-
-TODO: Dump/summarize the steps contents in this wiki
+The goal of this process is to run Ubuntu 16.04 on the ZYNQ Platform. In order to be able easy access to the FPGA resources linux kernel must include the fpga_manager kernel module provided by xilinx in their version of the linux kernel (e.i. petalinux). The idea is to combine a linux kernel image bootable from an SD card with an Ubuntu 16.04 rootfs. This can be done by following the instructions of the following link [2]. To use full capabilities of the platform, use a rootfs for aarch64 (arm64), this can be found at ubuntu's website. The one provided in [2] is armhf (arm32).
 
 With this you will be able to boot Ubuntu 16.04, without GUI support.
 
-Follow the indications for installing ERA as normal.
+Follow the indications for installing ERA as usual [3].
 
 ### Instaling GNUradio
 
@@ -32,8 +26,22 @@ Set Switch SW6 to (1:on,2:off,3:off,4:off) for booting from SD Card.
 ### Comunication with the Board
   UART through usb (115200 8N1 ttyUSB0)
 
+### Optimization Oportunities and Summary of Modifications and Implementations
+
+#### delete_head_no_wait
+delete_head_blocking used instead
+#### memset
+Adjusted memset size
+#### cexpf
+FPGA
+NEON vectorized
+#### viterbi_decoder
+NEON vectorized
+
 ## ERA on POWER
 
-### Refs
+# Refs
 
 [1] https://forums.xilinx.com/t5/Embedded-Linux/opencl-mali-gpu-Petalinux-zcu102/td-p/812797
+[2] https://medium.com/developments-and-implementations-on-zynq-7000-ap/install-ubuntu-16-04-lts-on-zynq-zc702-using-petalinux-2016-4-e1da902eaff7
+[3] https://github.com/IBM/era
