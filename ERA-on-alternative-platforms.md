@@ -32,10 +32,12 @@ Set Switch SW6 to (1:on,2:off,3:off,4:off) for booting from SD Card.
 delete_head_blocking used instead
 #### memset
 Adjusted memset size
-#### cexpf
+#### cexpf (on sync_short.cc)
 FPGA
 
 NEON vectorized
+
+VOLK vectorized (watchout with this implementation, since it seems to have much lower precision than the other two)
 #### viterbi_decoder
 NEON vectorized
 
