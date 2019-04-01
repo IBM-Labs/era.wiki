@@ -24,5 +24,32 @@ The following two commands runs the demo:
 
 A blue box should appear in Gazebo representing the other vehicle.
 
+Robot 1:
+
+<img src="https://github.com/IBM/era/wiki/pictures/gazebo1.png" width="600">
+
+Robot 2:
+
+<img src="https://github.com/IBM/era/wiki/pictures/gazebo2.png" width="600">
+
+Each robot builds its own occupancy grid map. It can be seen in RVIZ by subscribing to ``/local_map`` topic.
+
+Robot 1:
+
+<img src="https://github.com/IBM/era/wiki/pictures/rviz1.png" width="600">
+
+Robot 2:
+
+<img src="https://github.com/IBM/era/wiki/pictures/rviz2.png" width="600">
+
+``map_fuser`` node merges the remote and the local occupancy grid in each robot and publishes in the ``/combined_grid`` topic.
+
+Robot 1:
+
+<img src="https://github.com/IBM/era/wiki/pictures/rviz1_combined.png" width="600">
+
+Robot 2:
+
+<img src="https://github.com/IBM/era/wiki/pictures/rviz2_combined.png" width="600">
 
 
