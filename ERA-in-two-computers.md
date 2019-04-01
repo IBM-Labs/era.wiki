@@ -59,4 +59,6 @@ Robot 2:
 
 <img src="https://github.com/IBM/era/wiki/pictures/rviz2_combined.png" width="600">
 
+## Problems? Questions?
 
+Ask Akin Sisbot (easisbot@us.ibm.com)
