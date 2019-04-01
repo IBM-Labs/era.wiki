@@ -11,7 +11,7 @@ ERA requires:
  - GNU gcc/g++ 5.4
  - cmake 3.5.0+
  - python-wstool (`sudo apt-get install python-wstool`)
- - ROS Melodic and Gazebo 7
+ - ROS Melodic and Gazebo 9
  - GNU Radio 3.7.3+
  - <a href="https://github.com/bastibl/gr-ieee802-11" target="_blank">gr-ieee802-11</a>
  - Swig 3.0
