@@ -16,6 +16,13 @@ At each computer, please do the following:
 * Open the file ``wifi_transreceiver.grc`` with ``gnuradio-companion``, and change the IP Addresses of UDP Source and UDP Sink blocks to indicate current and target computer IPs.
 * Open the file ``era_gazebo/launch/v2v.launch`` and change the ``robot_name`` to the desired name of the robot for that computer. Also change the ``remote_port`` and ``local_port`` parameters in the same file.
 
+### Architecture
+
+The architecture of the demo is following:
+
+<img src="https://github.com/IBM/era/wiki/pictures/archi.png">
+
+
 ## Running
 
 The following two commands runs the demo:
