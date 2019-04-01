@@ -26,8 +26,8 @@ The architecture of the demo is following:
 ## Running
 
 The following two commands runs the demo:
-* roslaunch era_gazebo era_single.launch
-* roslaunch era_gazebo v2v.launch
+* ``roslaunch era_gazebo era_single.launch`` (for ROS Melodic, run ``roslaunch era_gazebo era_single_melodic.launch``)
+* ``roslaunch era_gazebo v2v.launch``
 
 A blue box should appear in Gazebo representing the other vehicle.
 
