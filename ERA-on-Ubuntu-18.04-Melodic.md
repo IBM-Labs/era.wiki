@@ -42,14 +42,14 @@ Some subset of these additional ROS packages is required to teleoperate the robo
  - ros-*-kobuki-keyop
  - ros-*-kobuki-node
 
-The following command should install all thei sudo package available dependencies:
+The following command should install all the sudo-package available dependencies (for Melodic):
 
 ```
 sudo apt-get install  ros-melodic-robot-state-publisher ros-melodic-robot-pose-publisher ros-melodic-joint-state-publisher ros-melodic-costmap-2d 
 
 ```
 
-We will get to the installation of the remaining packages below (by bringing the appropriate package sources into our catkin workspace and compiling them there).
+We will get to the installation of the remaining packages below (by bringing the appropriate package sources into the catkin workspace and compiling them there).
 
 
 ## Installing ERA
