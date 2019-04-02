@@ -1,4 +1,4 @@
-# Meta Package for the EPOCHS Reference Application (ERA) on Ubuntu 18.04 using ROS Melodic
+# Running EPOCHS Reference Application (ERA) on Ubuntu 18.04 with ROS Melodic
 
 This is the package to get if you want to install ERA. The rosinstall script will fetch the necessary packages in the catkin workspace.
 This version is used to install the ERA application on Ubuntu 18.04 LTS using ROS Melodic (rather than the former, "native" 16.04 LTS using ROS Kinetic version of these instructions).
