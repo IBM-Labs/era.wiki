@@ -117,7 +117,7 @@ grcc ./wifi_transceiver.grc -d .
 
 ## Running ERA
 
-Refer to the main README.md file at <a href="https://github.com/IBM/era_gazebo" target="_blank">The ERA Git Repository</a> for the rest of the use of ERA.
+Refer to the main README.md file at <a href="https://github.com/IBM/era" target="_blank">The ERA Git Repository</a> for the rest of the use of ERA.
 
 ## Contributors
 
