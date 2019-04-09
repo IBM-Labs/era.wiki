@@ -28,8 +28,12 @@ The following command should install all the turtlebot3 packages (for Melodic):
 
 ```
 sudo apt-get install  ros-melodic-turtlebot3* 
-
 ```
+For the single turlebot demo on Melodic, you will also need the depthimage-to-laserscan package.  The following command should install this requirement:
+```
+sudo apt-get install  ros-melodic-depthimage-to-laserscan
+```
+
 
 We will get to the installation of the remaining packages below (by bringing the appropriate package sources into the catkin workspace and compiling them there).
 
