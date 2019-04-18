@@ -33,7 +33,17 @@ delete_head_blocking used instead
 #### memset
 Adjusted memset size
 #### cexpf (on sync_short.cc)
-FPGA
+FPGA Implementation:
+
+Implementing a Design with the DMA IP requires recompiling the petalinux kernel without DMA support:
+
+petalinux-config -c kernel
+
+look for Device Drivers
+
+Disable DMA
+
+If petalinux-build fails, Enable DMA but make sure all the flags inside are deasserted
 
 NEON vectorized
 
