@@ -18,6 +18,9 @@ Currently installing gnuradio from ubuntu:arm64 repositories will provide a volk
 
 To make use of volk kernels, volk must be compiled from sources, and change the /lib/libvolk.so to point to the new compiled library
 
+When compiling gnuradio from sources, if you are compiling it with volk 1.4 or later apply this patch:
+https://github.com/gnuradio/gnuradio/commit/00c6f258259c61f25dc220402a9d07544942b414
+
 Check PYTHONPATH
 
 ## Booting 
