@@ -132,4 +132,7 @@ Similarly, we had to explicitly define the linking against the LZ4 compression l
 
 When we converted the `ros-interface` OOT block into a ROS node, we found that the callback function to process incoming ROS messages was never called. This was because the ROS `spin()` or `spinOnce()` functions were never called since the `ros-interface` instance is not a standalone program with a `main` function to call them. We solved this by using an alternative version of `spin()`, called `AsyncSpinner`. Then, when the `ros-interface` block is instantiated, the asynchronous spinner is started in the background. 
 
+### mapper consumes significant CPU when packet rate is low
+It turns out that the mapper looks for any updates on its input port and if it doesn't have any, returns immediately. Since the following block is waiting for data, the mapper work function is called again. Thus, when the packet period is low, the mapper function takes 100% of the CPU. Replacing `delete_head_nowait(pmt::intern("in"))` with `delete_head_blocking(pmt::intern("in"), 100)` solved the problem
+
 ## Miscellaneous
