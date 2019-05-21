@@ -29,6 +29,13 @@ The following command should install all the turtlebot3 packages (for Melodic):
 ```
 sudo apt-get install  ros-melodic-turtlebot3* 
 ```
+
+You should also add the folliwing line to the ~/.bashrc file:
+
+```
+export  TURTLEBOT3_MODEL=waffle
+```
+
 For the single turlebot demo on Melodic, you will also need the depthimage-to-laserscan package.  The following command should install this requirement:
 ```
 sudo apt-get install  ros-melodic-depthimage-to-laserscan
