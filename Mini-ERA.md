@@ -31,7 +31,7 @@ I recommend opening 3 separate terminal windows, and run the following commands:
 ### Terminal 3
 ```
 roscd era_gazebo/bagfiles
-rosbag play 2019-05-30-14-22-23.bag --clock
+rosbag play 2019-05-30-14-22-23.bag --clock . <-- THIS IS A LARGE FILE. GIT DIDN'T ACCEPT IT. I HAVE TO FIND ANOTHER WAY TO DELIVER IT.
 ```
 
 The output of the system is `/og_labeler/out_grid`, an occupancy grid. You can open up another terminal and run rviz to visualize the output.
