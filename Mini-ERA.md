@@ -22,13 +22,16 @@ You can find installation instructions in
 
 For now two launch files take care of running the system:
 
-``` 
-roslaunch era_gazebo object_detection.launch
-roslaunch era_gazebo occupancy_grid_labeler.launch
-```
-The system expects following topics:
-* `/camera/color/image_raw` :color image
-* `/camera/aligned_depth_to_color/image_raw` : depth image with pixels properly aligned with the color image
-* `/camera/aligned_depth_to_color/camera_info` : associated camera info
+I recommend opening 3 separate terminal windows, and run the following commands:
 
-The output of the system is `/og_labeler/out_grid`, an occupancy grid.
+### Terminal 1:
+`roslaunch era_gazebo object_detection.launch`
+### Terminal 2
+`roslaunch era_gazebo occupancy_grid_labeler.launch`
+### Terminal 3
+```
+roscd era_gazebo/bagfiles
+rosbag play 2019-05-30-14-22-23.bag --clock
+```
+
+The output of the system is `/og_labeler/out_grid`, an occupancy grid. You can open up another terminal and run rviz to visualize the output.
