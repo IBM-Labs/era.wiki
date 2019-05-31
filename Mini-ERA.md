@@ -13,6 +13,7 @@ You can find installation instructions in
 - We use some helper functions of tensorflow models. Clone [detection models](https://github.com/tensorflow/models.git) and place them in your computer (Remember the folder where you put them).
 - Download the object detection model that you would like to use. By default we use [ssd_mobilenet_v1_coco](http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v1_coco_2018_01_28.tar.gz). Download the model that you want to use from the [detection zoo](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md). 
 - Extract the object detection model into `era_gazebo/models` folder
+- Download the [bagfile](https://ibm.box.com/s/kb5iritl7ljwrdo9e6c512air7vlter8) and place it in `era_gazebo/bagfiles` folder
 
 # Setting up the system
 - You need to edit `object_detection.launch` file in `era_gazebo/launch`
@@ -33,7 +34,7 @@ I recommend opening 3 separate terminal windows, and run the following commands:
 ### Terminal 3
 ```
 roscd era_gazebo/bagfiles
-rosbag play 2019-05-30-14-22-23.bag --clock . <-- THIS IS A LARGE FILE. GIT DIDN'T ACCEPT IT. I HAVE TO FIND ANOTHER WAY TO DELIVER IT.
+rosbag play 2019-05-30-14-22-23.bag --clock 
 ```
 
 The output of the system is `/og_labeler/out_grid`, an occupancy grid. You can open up another terminal and run rviz to visualize the output.
