@@ -4,6 +4,8 @@ Mini-ERA consist of DNN based object detection and labeled occupancy grid creati
 
 ## Installation
 
+Mini-ERA is in era_gazebo package. You can download it [here](https://github.com/IBM/era_gazebo)
+
 In addition to ERA's requirements Mini-ERA requires tensorflow and tensorflow detection models.
 
 You can find installation instructions in 
