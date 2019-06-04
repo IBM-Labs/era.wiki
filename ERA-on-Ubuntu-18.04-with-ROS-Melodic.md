@@ -19,6 +19,11 @@ ERA requires:
 
 **Note that gr-ieee802-11 is included as a package in this project (i.e. no need to clone it separately).**
  
+To include some of these, use the following commands:
+```
+sudo apt-get install  swig
+sudo apt-get install  doxygen
+```
 
 Follow <a href="http://wiki.ros.org/melodic/Installation/Ubuntu" target="_blank">these</a> instructions in ROS' official website to install ROS Melodic and Gazebo 9 on Ubuntu 18.04. We recommend installing _desktop-full install_ (`ros-melodic-desktop-full`).
 
@@ -63,6 +68,8 @@ catkin_init_workspace
 git clone https://github.com/IBM/era.git
 cd ..
 wstool init src src/era/era.rosinstall
+catkin_make
+source devel/setup.bash
 ```
 
 ### Installation into an Existing Workspace
