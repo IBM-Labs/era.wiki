@@ -44,6 +44,10 @@ $ cp -r bazel-bin/libtensorflow_cc.so /usr/local/lib/
 $ cp -r bazel-bin/libtensorflow_framework.so /usr/local/lib/
 $ sudo ldconfig # refresh shared library cache.
 ```
+
+3. OpenCV 3 and Eigen 3
+
+
 ## Installation
 
 ```
@@ -57,7 +61,10 @@ $ make
 
 you should now have an executable called `mini-era`
 
-You can download a sample file 
+You can download a [sample video file](https://ibm.box.com/s/i0gtu0nai7lye9ogzai7wtbapd978186) and run it with the following command:
+```
+mini_era sample_video.mp4
+```
 
 
 
