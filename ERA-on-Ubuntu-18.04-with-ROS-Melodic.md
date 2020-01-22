@@ -35,7 +35,7 @@ The following command should install all the turtlebot3 packages (for Melodic):
 sudo apt-get install  ros-melodic-turtlebot3* 
 ```
 
-You should also add the folliwing line to the ~/.bashrc file:
+You should also add the following line to the ~/.bashrc file:
 
 ```
 export  TURTLEBOT3_MODEL=waffle
@@ -137,10 +137,7 @@ grcc ./wifi_transceiver.grc -d .
 
 Refer to the main README.md file at <a href="https://github.com/IBM/era" target="_blank">The ERA Git Repository</a> for the rest of the use of ERA.
 Note: for the Melodic build, the "launch" files (e.g. those ending in .launch) should use the versions that have "melodic" in their name, e.g. where the initial launch of the era_gazebo model is invoked as:
-```
-roslaunch era_gazebo era.launch
-```
-the melodic version should be invoked as:
+
 ```
 roslaunch era_gazebo era_melodic.launch
 ```
