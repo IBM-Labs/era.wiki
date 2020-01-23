@@ -73,6 +73,7 @@ wstool init src src/era/era.rosinstall
 catkin_make
 source devel/setup.bash
 ```
+We also recommend putting `. ~/catkin_ws/devel/setup.bash` into the `.bashrc` file.
 
 ### Installation into an Existing Workspace
 
