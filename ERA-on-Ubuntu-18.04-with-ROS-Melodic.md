@@ -10,9 +10,9 @@ ERA requires:
  - Python 2.7
  - GNU gcc/g++ 5.4
  - cmake 3.5.0+
- - python-wstool (`sudo apt-get install python-wstool`)
+ - python-wstool 
  - ROS Melodic and Gazebo 9
- - GNU Radio 3.7.3+
+ - GNU Radio 3.7.3+ 
  - <a href="https://github.com/bastibl/gr-ieee802-11" target="_blank">gr-ieee802-11</a>
  - Swig 3.0
  - LZ4 1.7.0+
@@ -23,9 +23,11 @@ To include some of these, use the following commands:
 ```
 sudo apt-get install  swig
 sudo apt-get install  doxygen
+sudo apt-get install gnuradio
+sudo apt-get install python-wstool
 ```
 
-Follow <a href="http://wiki.ros.org/melodic/Installation/Ubuntu" target="_blank">these</a> instructions in ROS' official website to install ROS Melodic and Gazebo 9 on Ubuntu 18.04. We recommend installing _desktop-full install_ (`ros-melodic-desktop-full`).
+Follow <a href="http://wiki.ros.org/melodic/Installation/Ubuntu" target="_blank">these</a> instructions in ROS' official website to install ROS Melodic and Gazebo 9 on Ubuntu 18.04. We recommend installing _desktop-full install_ (`sudo apt-get install ros-melodic-desktop-full`).
 
 ROS Melodic does not have turtlebot 2 packages in the repository, instead we will install and use turtlebot 3. Please install all turtlebot3 packages.
 
