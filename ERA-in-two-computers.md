@@ -27,7 +27,7 @@ The architecture of the demo is following:
 ## Running
 
 The following two commands runs the demo:
-* ``roslaunch era_gazebo era_single.launch`` (for ROS Melodic, run ``roslaunch era_gazebo era_single_melodic.launch``)
+* ``roslaunch era_gazebo era_single_robot.launch`` 
 * ``roslaunch era_gazebo v2v.launch``. Use ``v2v_dev1.launch`` or ``v2v_dev2.launch`` for the case where actual USRP devices are used for the demo. If there is any issue with the range of communication, the parameter tx-gain and rx-gain in the v2v_dev?.launch files can be adjusted (range 10 to 90) to see if the packet error rate improves. 
 
 A blue box should appear in Gazebo representing the other vehicle.
