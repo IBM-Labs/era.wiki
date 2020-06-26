@@ -126,8 +126,6 @@ sudo make install
 sudo ldconfig
 ```
 
-Generate the GNU Radio Python flowgraph:
-
 Finally, the GNU Radio-based implementation of the IEEE 802.11p transceiver has to be generated using the GNU Radio Companion compiler (`grcc`):
 
 ```
@@ -142,15 +140,8 @@ Refer to the main README.md file at <a href="https://github.com/IBM/era" target=
 Note: for the Melodic build, the "launch" files (e.g. those ending in .launch) should use the versions that have "melodic" in their name, e.g. where the initial launch of the era_gazebo model is invoked as:
 
 ```
-roslaunch era_gazebo era_melodic.launch
+roslaunch era_gazebo era_two_robots.launch
 ```
-This general pattern should be used throughout, e.g. when running on ROS Melodic, replace:
-```
-era.launch           with   era_melodic.launch
-era_single.launch    with   era_single_melodic.launch
-era_playback.launch  with   era_playback_melodic.launch
-```
-in all the instructions for the ROS Kinetic instructions at <a href="https://github.com/IBM/era" target="_blank">The ERA Git Repository</a>.
 
 ## Contributors
 
