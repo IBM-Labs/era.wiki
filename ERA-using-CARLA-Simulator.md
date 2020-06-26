@@ -25,6 +25,8 @@ sudo apt-get install gnuradio
 sudo apt-get install python-wstool
 ```
 
+Follow <a href="https://carla.readthedocs.io/en/latest/start_quickstart/" target="_blank">these</a> instructions to install CARLA.
+
 Follow <a href="http://wiki.ros.org/melodic/Installation/Ubuntu" target="_blank">these</a> instructions in ROS' official website to install ROS Melodic on Ubuntu 18.04. We recommend installing _desktop-full install_ (`sudo apt-get install ros-melodic-desktop-full`).
 
 
@@ -112,14 +114,25 @@ cd ~/catkin_ws/src/dsrc/gr-ieee802-11/examples
 grcc ./wifi_transceiver.grc -d .
 ```
 
+## Installing Carla Ros Bridge
 
+Carla-ros-bridge is a ROS package that communicates with the CARLA server and links ROS world to CARLA world.
+
+Download and install carla-ros-bridge with the following commands:
+
+```
+cd ~/catkin_ws/src
+git clone https://github.com/carla-simulator/ros-bridge.git
+cd ~/catkin_ws
+catkin_make
+```
 ## Running ERA
 
 Refer to the main README.md file at <a href="https://github.com/IBM/era" target="_blank">The ERA Git Repository</a> for the rest of the use of ERA.
 Note: for the Melodic build, the "launch" files (e.g. those ending in .launch) should use the versions that have "melodic" in their name, e.g. where the initial launch of the era_gazebo model is invoked as:
 
 ```
-roslaunch era_gazebo era_two_robots.launch
+roslaunch era_gazebo carla_with_two_cars.launch
 ```
 
 ## Contributors
