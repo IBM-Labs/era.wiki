@@ -1,6 +1,6 @@
 ERA and CARLA use ROS to communicate each other. Standalone ERA currently does not have a way to read from or write to CARLA however it is not a complicated task to add that functionality.
 
-### How the system works? 
+## How the system works? 
 
 CARLA is a driving simulator using unreal engine to simulate environments, vehicles, pedestrians, and sensors. It has a server-client architecture which means that you need to run Carla as a standalone application and interact with it through its API. CARLA's API is written in Python. 
 
@@ -10,20 +10,20 @@ ERA (master branch) uses [ros-bridge](https://github.com/carla-simulator/ros-bri
 
 Current version of ERA only reads lidar data, camera data, and vehicle position data.
 
-### How to install ERA with CARLA?
+## How to install ERA with CARLA?
 
 Follow [this wiki page](https://github.com/IBM/era/wiki/ERA-using-CARLA-Simulator). 
 
 As a summary, you need to install CARLA (apt-get), ros-bridge, and ERA ROS version. 
 
-### How to run the system?
+## How to run the system?
 
 Running the system is straight forward:
 * First run CARLA in a separate terminal: `/opt/carla-simulator/bin/CarlaUE4.sh`
 * Run ERA in another terminal: `roslaunch era_gazebo carla_two_cars.launch`
 * Finally you may want to run `rviz` in a third terminal for visualization.
 
-### What is happening under the hood?
+## What is happening under the hood?
 
 `roslaunch era_gazebo carla_two_cars.launch` does many things and launches a bunch of ros nodes in parallel. 
 
@@ -39,3 +39,8 @@ Running the system is straight forward:
    - `$(find era_gazebo)/launch/v2v.launch`: enables v2v communication. It runs the gnuradio communication layer between vehicles
    - `$(find era_gazebo)/launch/object_detection.launch`: It runs object detection using the front camera image.
  
+## Creating Scenarios
+
+This is the tricky and somewhat painful part of the process. Unfortunately there is no easy way to create scenarios. A lot of trial and error is used in the process.
+
+The scenario is defined in the python script `era_gazebo/scripts/spawn_carla_npc.py`. This file is not a ROS file and communicates directly with CARLA through its python API. 
