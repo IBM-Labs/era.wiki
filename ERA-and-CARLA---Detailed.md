@@ -60,3 +60,7 @@ ERA uses `read_bag.py` script to read a bag file containing recorded sensor stre
 
 I recommend creating a ROS node that reads the relevant topics from CARLA and sends them to ERA through TCP (like we do in `read_bag.py`)
 
+## ERA to CARLA link
+
+Anything that goes to CARLA uses the ROS interface. ERA to CARLA link is in fact ERA to ROS link. The task will be to create a ROS node similar to `read_bag.py` which opens a TCP connection to ERA and reads the merged occupancy maps. Once the map is read this node should shape it to a `nav_msgs/OccupancyGrid.msg` and publish it. This will make the merged occupancy map available to the whole ROS environment.
+
