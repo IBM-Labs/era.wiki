@@ -1,3 +1,5 @@
+# ROS ERA and CARLA
+
 ERA and CARLA use ROS to communicate each other. Standalone ERA currently does not have a way to read from or write to CARLA however it is not a complicated task to add that functionality.
 
 ## How the system works? 
@@ -44,3 +46,17 @@ Running the system is straight forward:
 This is the tricky and somewhat painful part of the process. Unfortunately there is no easy way to create scenarios. A lot of trial and error is used in the process.
 
 The scenario is defined in the python script `era_gazebo/scripts/spawn_carla_npc.py`. This file is not a ROS file and communicates directly with CARLA through its python API. 
+
+`spawn_carla_npc.py` is the file to fill to create a scenario. This file connects to Carla server, spawns additional non-user controlled (NPC) vehicles and pedestrians. It is also able to move them with a given speed and direction.
+
+
+# Standalone ERA and CARLA
+
+The interface between standalone ERA and CARLA is not complete.This section provides some insights on linking the two.
+
+## CARLA to ERA link
+
+ERA uses `read_bag.py` script to read a bag file containing recorded sensor streams. These files have been generated using CARLA's ros interface. This means that reading real-time sensor information from CARLA is quite straightforward since the interface is almost identical to reading a bag file. 
+
+I recommend creating a ROS node that reads the relevant topics from CARLA and sends them to ERA through TCP (like we do in `read_bag.py`)
+
