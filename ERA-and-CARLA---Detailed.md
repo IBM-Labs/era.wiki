@@ -64,3 +64,9 @@ I recommend creating a ROS node that reads the relevant topics from CARLA and se
 
 Anything that goes to CARLA uses the ROS interface. ERA to CARLA link is in fact ERA to ROS link. The task will be to create a ROS node similar to `read_bag.py` which opens a TCP connection to ERA and reads the merged occupancy maps. Once the map is read this node should shape it to a `nav_msgs/OccupancyGrid.msg` and publish it. This will make the merged occupancy map available to the whole ROS environment.
 
+If you want to make the vehicles react to the occupancy map, there are three options:
+
+1. Creating a custom node to stop the vehicle: This is not too hard. This custom node will subscribe to the merged occupancy grid and look if the cells corresponding to the vehicles moving direction is occupied. If that is the case, then it will send a stop command (velocity 0) to CARLA (through the ROs interface)
+2. Using a ROS Navigation motion planner: This option is easier to build but harder to tweak. ROS has already a complete motion planner that uses occupancy maps to navigation a robot. You can use this motion planner and give the merged occupancy grid as an input. The planner will plan a path and update the path accordingly. The issue with this approach is the lack of lane information in the planner. The planner will make the vehicle go anywhere in the free space which is not the right way to drive a car.
+3. Use Carla's own navigation stack: I am not entirely sure about this since I have never used it. I know that CARLA ha some navigation capabilities. There might be a way to link ROS based occupancy map navigation to CARLA's own navigation.
+
